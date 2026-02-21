@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bhaya Electrical | Professional Electrical Services</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "navy-deep": "#0a192f",
+              "accent-yellow": "#fbbf24",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display"
+  >
+    <header
+      class="sticky top-0 z-50 w-full bg-white/95 dark:bg-navy-deep/95 backdrop-blur-sm border-b border-slate-200 dark:border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <div class="flex items-center gap-3">
+            <div class="flex items-center">
+              <img
+                src="logo.png"
+                alt="BhayaElectrical Logo"
+                class="h-40 w-auto object-contain"
+              />
+            </div>
+          </div>
+          <nav class="hidden md:flex items-center gap-8">
+            <a
+              class="text-sm font-semibold hover:text-primary transition-colors"
+              href="#"
+              >Home</a
+            >
+            <a
+              class="text-sm font-semibold hover:text-primary transition-colors"
+              href="#services"
+              >Services</a
+            >
+            <a
+              class="text-sm font-semibold hover:text-primary transition-colors"
+              href="#about"
+              >About</a
+            >
+          </nav>
+          <div class="flex items-center gap-4">
+            <!-- Emergency Button -->
+            <a
+              id="emergencyBtn"
+              class="hidden lg:flex items-center gap-2 px-4 py-2 rounded-lg font-bold text-sm text-navy-deep transition-colors duration-500"
+              href="tel:8329477821"
+            >
+              <span class="material-symbols-outlined text-sm">emergency</span>
+              24/7 EMERGENCY
+            </a>
+
+            <!-- Contact Button -->
+            <a
+              href="#contact"
+              class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-lg font-bold text-sm transition-all shadow-md inline-flex items-center justify-center"
+            >
+              Contact Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section
+        class="relative overflow-hidden bg-navy-deep pt-16 pb-24 lg:pt-32 lg:pb-40"
+      >
+        <div class="absolute inset-0 opacity-20 pointer-events-none">
+          <div
+            class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(#137fec_1px,transparent_1px)] [background-size:40px_40px]"
+          ></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="flex flex-col gap-8">
+              <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/30 text-xs font-bold uppercase tracking-wider"
+              >
+                <span class="relative flex h-2 w-2">
+                  <span
+                    class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"
+                  ></span>
+                  <span
+                    class="relative inline-flex rounded-full h-2 w-2 bg-primary"
+                  ></span>
+                </span>
+                Licensed &amp; Insured Master Electricians
+              </div>
+              <h2
+                class="text-5xl lg:text-7xl font-black text-white leading-[1.1] tracking-tight"
+              >
+                Reliable Energy <br />
+                <span class="text-primary">For Your Home</span> &amp; Business
+              </h2>
+              <p class="text-lg text-slate-300 max-w-xl leading-relaxed">
+                Expert residential and commercial electrical solutions. From
+                emergency repairs to full property rewiring, we deliver safety
+                and excellence 24/7.
+              </p>
+              <div class="flex flex-wrap gap-4">
+                <!-- Request Immediate Service Button -->
+                <button
+                  onclick="window.location.href = '#contactForm'"
+                  class="px-8 py-4 bg-primary text-white font-bold rounded-xl text-lg hover:scale-105 transition-transform shadow-xl shadow-primary/20"
+                >
+                  Request Immediate Service
+                </button>
+
+                <!-- View Our Services Button -->
+                <button
+                  onclick="window.location.href = '#services'"
+                  class="px-8 py-4 bg-white/10 text-white font-bold rounded-xl text-lg hover:bg-white/20 transition-all border border-white/20 backdrop-blur-md"
+                >
+                  View Our Services
+                </button>
+              </div>
+
+              <div class="flex items-center gap-6 pt-4">
+                <div class="flex -space-x-3">
+                  <img
+                    alt="Satisfied customer 1"
+                    class="w-12 h-12 rounded-full border-4 border-navy-deep object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqDqDwlt9AxsMt5y4TMyNsgD0HBAcLiO0Gk4IlXlDIwXFWPtfuhXkejWJpiIxHpJGi9CRHUgOOfYXqRj-WogsZsvrXm6GsvW8a2pCknS58oPcretuaTFQEy899aoUjn7fYYc9m1kPyVn1JWQsfXQTTtlN_D9EYGM_-e0vflSQOgrceWRSnC-I1B3djCP0ssn4XVG92S4vgG_zyd99RtFgwZhZUlmuMhax_ATSgWEcT3yoN4h31mgNRfXNCyBbVI_hDRcNoB5Tik17z"
+                  />
+                  <img
+                    alt="Satisfied customer 2"
+                    class="w-12 h-12 rounded-full border-4 border-navy-deep object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu9unylkwPS_sEYgtJfHeywcc6yYXhoWZUGR7ZeOyLgghB7GcGTuskf1j2FFLV-q6NVca6-E1-9ajvxt3qKbBcpdT8Fd_uO_53KgngLxUdMdIb2b7zecrCiJyrlsWmUuq6pcIBQLWgPq6_kKohFvZABU_k-bGz8TBrURu8mwq1vUE-0hgnUHYndFKE08ApElZU-7qOXfBkbZhcxSRvaCTqWzq0kozYJpV7AbFSaF-yPOBZcWlGmrPTI3-Kr1eliIJ6ZjLRL5oc4GcU"
+                  />
+                  <img
+                    alt="Satisfied customer 3"
+                    class="w-12 h-12 rounded-full border-4 border-navy-deep object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPh_fj5GK4gG0lFFLzDiW5sxmc3i6sNOm4umVK0CMMuuQ5rZw7Hc7HM5DnMpQ5yR2yRVqjc8vFgnWc7P02EzNV3GVOGShBl86_Tmk8XgTn26Dv81THYpNjwaKpRsboMooiGczX06SsTmT59j0_em3WViCzTEhXB6SoDPkMAKndDIcUXzLwbf95x9WYXzCOcwtaRRk2lqtx_O428lLo4PvtJFqFcC6iwf-XBMm5dqaKqusG84Kp9ILZoDr7RVpctpDYGQK3VfFPm0h4"
+                  />
+                </div>
+                <div class="text-sm">
+                  <p class="text-white font-bold">4.9/5 Average Rating</p>
+                  <p class="text-slate-400">Based on 500+ local reviews</p>
+                </div>
+              </div>
+            </div>
+            <div class="relative group">
+              <div
+                class="absolute -inset-4 bg-primary/20 rounded-3xl blur-2xl group-hover:bg-primary/30 transition-all"
+              ></div>
+              <div
+                class="relative aspect-square lg:aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-white/10"
+              >
+                <img
+                  alt="Professional electrician working on a modern electrical panel"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU32q3mBPMOInelk4HoJVe2WsiZG57LUKn3utHG1oxmMOH-WMlqUXXLLzIec9ImoiEp7FhA6DHvuo9Ud0DzQDJCTf4t-1ue44zRvJjZP9HdlPaKsCDJluN7u9r8m5aT1vJjYyIOIDq3ZJonb7XAtmoh4zLg8u2cXYqBm4sysLctrQeeMcSe0cWPK7YWXOgOPYMqCAaA71fHoaQ2zgmJ5pKco4O1JD8WZ2VdY0BgbJQWoywiC8TUo9GGQAUwUGm0huB0-zEWHHdgGQL"
+                />
+                <div
+                  class="absolute bottom-6 left-6 right-6 p-6 bg-white/95 dark:bg-navy-deep/95 backdrop-blur-md rounded-2xl shadow-xl border-l-4 border-accent-yellow"
+                >
+                  <div class="flex items-center gap-4">
+                    <div
+                      class="bg-accent-yellow/20 p-3 rounded-lg text-accent-yellow"
+                    >
+                      <span class="material-symbols-outlined text-2xl"
+                        >verified</span
+                      >
+                    </div>
+                    <div>
+                      <p
+                        class="text-navy-deep dark:text-white font-bold text-lg"
+                      >
+                        Fast Response Guaranteed
+                      </p>
+                      <p class="text-slate-600 dark:text-slate-400 text-sm">
+                        We arrive within 60 minutes for emergencies.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-24 bg-white dark:bg-background-dark" id="services">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2
+              class="text-primary font-bold uppercase tracking-widest text-sm mb-4"
+            >
+              Our Expertise
+            </h2>
+            <h3 class="text-4xl font-black text-navy-deep dark:text-white mb-6">
+              Comprehensive Electrical Solutions
+            </h3>
+            <p class="text-slate-600 dark:text-slate-400 text-lg">
+              Whether it's a small residential fix or a major commercial
+              installation, our master electricians handle it with precision and
+              care.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+              class="group bg-background-light dark:bg-navy-deep/40 rounded-2xl overflow-hidden border border-transparent hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+            >
+              <div class="h-48 overflow-hidden relative">
+                <img
+                  alt="Modern pendant light installation"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9pEYrGSC3aARPvKYE1wa_TK-YO8YeKYy9CYwt7dYassGEFR1vUaRjm-4qowaWa4IwXitx-0JxfI5IOqU95ReEvDs8uZYgeRziUtWOc1KZ5H30RVFHKXJl8m_0KEsa1us5BayG1B0vVvryCQ1wSPuNX1zhlLtaxzZU1TNVoYJ9l5HzovSD3ULSFTac1qGj1T-aPFIAXDaO82bGXK3xQ-Yw8UZ3vX0_YuygX3cN8bMFCmFCn9RKqK7F1cHC7c9yHj0eLPEQ8m9en6fk"
+                />
+                <div
+                  class="absolute top-4 left-4 w-10 h-10 bg-white dark:bg-navy-deep rounded-lg shadow-sm flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all"
+                >
+                  <span class="material-symbols-outlined text-xl"
+                    >light_group</span
+                  >
+                </div>
+              </div>
+              <div class="p-6">
+                <h4
+                  class="text-xl font-bold text-navy-deep dark:text-white mb-3"
+                >
+                  Light Fitting
+                </h4>
+                <p
+                  class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6"
+                >
+                  Indoor and outdoor architectural lighting solutions including
+                  smart home integrations.
+                </p>
+                <a
+                  class="inline-flex items-center text-primary font-bold text-sm gap-2 group/link"
+                  href="#"
+                >
+                  Learn More
+                  <span
+                    class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform"
+                    >arrow_forward</span
+                  >
+                </a>
+              </div>
+            </div>
+            <div
+              class="group bg-background-light dark:bg-navy-deep/40 rounded-2xl overflow-hidden border border-transparent hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+            >
+              <div class="h-48 overflow-hidden relative">
+                <img
+                  alt="Close-up of organized colored wires or a breaker box"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1uuifXRQWGBzjHBFbdRPdpzFFtxIdVIXqGc2tOojKE7KG9uqr443CGlve7NtMSzlMXuh9yW65lYakHtT2gMEjK59Q0aKJLdoauu_jj4-srfbQLls3diUnYMP9Jo4RIPFaD3oCsGDHsOn2VR_sNIkF9rEONR9hb5NhR4kkTPQCQeAYXz8Xh-sh6PQk8AwOLR1yGeUeSCKUdJxFxK20D06gkzM1J5SxNm1LSf0nwE8mQ6R0wLFHmvGy_09c0CJYjGaTZ0RICCdw5mh9"
+                />
+                <div
+                  class="absolute top-4 left-4 w-10 h-10 bg-white dark:bg-navy-deep rounded-lg shadow-sm flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all"
+                >
+                  <span class="material-symbols-outlined text-xl"
+                    >settings_input_component</span
+                  >
+                </div>
+              </div>
+              <div class="p-6">
+                <h4
+                  class="text-xl font-bold text-navy-deep dark:text-white mb-3"
+                >
+                  Wiring &amp; Rewiring
+                </h4>
+                <p
+                  class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6"
+                >
+                  Safe and efficient full-property electrical overhauls for
+                  older buildings and new builds.
+                </p>
+                <a
+                  class="inline-flex items-center text-primary font-bold text-sm gap-2 group/link"
+                  href="#"
+                >
+                  Learn More
+                  <span
+                    class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform"
+                    >arrow_forward</span
+                  >
+                </a>
+              </div>
+            </div>
+            <div
+              class="group bg-background-light dark:bg-navy-deep/40 rounded-2xl overflow-hidden border border-transparent hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+            >
+              <div class="h-48 overflow-hidden relative">
+                <img
+                  alt="Modern electrical panel or sleek wall switches"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH9sZh2v4yZjinMu1-oTxNsPZzkT1xEdtrlp9mU9aVvue0PsGH7YjbhgsyDrohKcYAFxaDfx7EdCrKHNTdpkoKlBNWCGxC205fo8bx88Wk02EU1gnIhh3ubKy07wvO6YgtU4yONimU6eSFIEkbokO9bKFU08sveJXmTYjYHdlyxS7Ij5-7VfZSgafkdkuZsEaj-iEs6JnSTfJREw3CbPuCKP_oBVwmt5Rh5TEh_FaN2Via4SGD-GoavyXbeeVS7MjkFEE67e5Mop0p"
+                />
+                <div
+                  class="absolute top-4 left-4 w-10 h-10 bg-white dark:bg-navy-deep rounded-lg shadow-sm flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all"
+                >
+                  <span class="material-symbols-outlined text-xl"
+                    >electric_meter</span
+                  >
+                </div>
+              </div>
+              <div class="p-6">
+                <h4
+                  class="text-xl font-bold text-navy-deep dark:text-white mb-3"
+                >
+                  Switches &amp; Panels
+                </h4>
+                <p
+                  class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6"
+                >
+                  Modern circuit breaker upgrades, surge protection, and main
+                  electrical panel repairs.
+                </p>
+                <a
+                  class="inline-flex items-center text-primary font-bold text-sm gap-2 group/link"
+                  href="#"
+                >
+                  Learn More
+                  <span
+                    class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform"
+                    >arrow_forward</span
+                  >
+                </a>
+              </div>
+            </div>
+            <div
+              class="group bg-background-light dark:bg-navy-deep/40 rounded-2xl overflow-hidden border border-transparent hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+            >
+              <div class="h-48 overflow-hidden relative">
+                <img
+                  alt="Technician responding with a service van or tool belt"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcvOv2VnQdSTB6r6ejCda-fM-i_Xy-l_3n9kBxfjhtkYJBM9dHQ9nMeRgiFRioAj-cQnILShj0ykVvV9q2UqEyhlQUMz-ghejwMSoQJgj4tOvpPT69FlL7SYrNIJGNNdgAJceyCk_UCfUa71LyMlTsZlvqDqNx-T0kqN4kTHDeoc-gLMhskfDbFbd8bzQmEWoL1jEOQ0J2nMSUDLDRllIAexWacr8A8lA5zUP1v3S1YtWP9Kwm_TepuE6eed8l-R43b9Hzkb8Xg6H4"
+                />
+                <div
+                  class="absolute top-4 left-4 w-10 h-10 bg-white dark:bg-navy-deep rounded-lg shadow-sm flex items-center justify-center text-accent-yellow group-hover:bg-accent-yellow group-hover:text-navy-deep transition-all"
+                >
+                  <span class="material-symbols-outlined text-xl">warning</span>
+                </div>
+              </div>
+              <div class="p-6">
+                <h4
+                  class="text-xl font-bold text-navy-deep dark:text-white mb-3"
+                >
+                  Emergency 24/7
+                </h4>
+                <p
+                  class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6"
+                >
+                  Rapid response for power outages, electrical fires, and
+                  hazardous wiring situations.
+                </p>
+                <a
+                  class="inline-flex items-center text-primary font-bold text-sm gap-2 group/link"
+                  href="#"
+                >
+                  Get Help Now
+                  <span
+                    class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform"
+                    >arrow_forward</span
+                  >
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-24 bg-navy-deep relative overflow-hidden" id="about">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative group">
+              <div
+                class="absolute inset-0 bg-primary/10 rounded-3xl blur-xl group-hover:bg-primary/20 transition-all duration-500"
+              ></div>
+              <div class="relative overflow-hidden rounded-3xl">
+                <img
+                  alt="Professional electrician on a job site"
+                  class="rounded-3xl shadow-2xl object-cover aspect-[4/3] w-full transform group-hover:scale-105 transition-transform duration-700"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm8oPvphP1QeVxTDX3iRjliApbtqFe930MsKZCYmTO3NWR3nV4d0jkASUKixgccVU9jwMFX3jdVTFeQ7T8-1GhBurytYrUv3c3XocQADqUk0ZFnv7tNbkut6J6wZiLIrHT1D_6rsKWVVkBE75o6LxL0m5JvRw6rxc8moM2eS0kXIO-bQTIqVqpiGbsttgI9AnSF1h3SqSYQN5w8XP-_ySIRKNGhWlH9FvFWT_KVq6wio6NsIWosAt7idiXWMrsd5fHGOgdveBhZifm"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-navy-deep/60 to-transparent"
+                ></div>
+              </div>
+              <div
+                class="absolute -bottom-8 -right-8 bg-primary p-8 rounded-2xl shadow-xl hidden md:block border border-white/10 backdrop-blur-sm bg-opacity-95"
+              >
+                <p class="text-white text-5xl font-black mb-1">15+</p>
+                <p
+                  class="text-blue-100 font-bold uppercase tracking-widest text-xs"
+                >
+                  Years of Excellence
+                </p>
+              </div>
+            </div>
+            <div>
+              <h2
+                class="text-primary font-bold uppercase tracking-widest text-sm mb-4"
+              >
+                Why Choose BhayaElectrical
+              </h2>
+              <h3 class="text-4xl font-black text-white mb-8">
+                Committed to Quality &amp; Safety
+              </h3>
+              <div class="space-y-8">
+                <div class="flex gap-6">
+                  <div
+                    class="shrink-0 w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-accent-yellow"
+                  >
+                    <span class="material-symbols-outlined">shield</span>
+                  </div>
+                  <div>
+                    <h4 class="text-lg font-bold text-white mb-2">
+                      Safety First Approach
+                    </h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                      We strictly adhere to all National Electrical Codes and
+                      safety regulations to protect your property and family.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-6">
+                  <div
+                    class="shrink-0 w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-accent-yellow"
+                  >
+                    <span class="material-symbols-outlined">payments</span>
+                  </div>
+                  <div>
+                    <h4 class="text-lg font-bold text-white mb-2">
+                      Upfront Fixed Pricing
+                    </h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                      No hidden fees or hourly rate surprises. You get a
+                      transparent, itemized quote before any work begins.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-6">
+                  <div
+                    class="shrink-0 w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-accent-yellow"
+                  >
+                    <span class="material-symbols-outlined">verified_user</span>
+                  </div>
+                  <div>
+                    <h4 class="text-lg font-bold text-white mb-2">
+                      Lifetime Workmanship Warranty
+                    </h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                      We stand by our work. If any issue arises from our labor,
+                      we'll fix it free of charge, forever.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-24 bg-background-light dark:bg-background-dark"
+        id="contact"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            class="bg-white dark:bg-navy-deep rounded-[2rem] shadow-2xl overflow-hidden border border-slate-200 dark:border-white/5"
+          >
+            <div class="grid lg:grid-cols-2">
+              <div class="p-10 lg:p-16">
+                <h3
+                  class="text-3xl font-black text-navy-deep dark:text-white mb-4"
+                >
+                  Get a Free Estimate
+                </h3>
+                <p class="text-slate-600 dark:text-slate-400 mb-8">
+                  Tell us about your project and we'll get back to you within 2
+                  business hours.
+                </p>
+                <form id="contactForm" class="space-y-6 novalidate">
+                  <div
+                    id="formAlert"
+                    class="hidden p-4 rounded-lg text-sm font-semibold"
+                  ></div>
+
+                  <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                      <label
+                        class="block text-sm font-bold text-navy-deep dark:text-white mb-2"
+                      >
+                        Full Name
+                      </label>
+                      <input
+                        id="name"
+                        class="w-full bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none transition-all"
+                        placeholder="Name"
+                        type="text"
+                        required
+                        minlength="3"
+                      />
+                    </div>
+
+                    <div>
+                      <label
+                        class="block text-sm font-bold text-navy-deep dark:text-white mb-2"
+                      >
+                        Phone Number
+                      </label>
+                      <input
+                        id="phone"
+                        class="w-full bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none transition-all"
+                        placeholder="Enter number"
+                        type="tel"
+                        pattern="[0-9]{10}"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label
+                      class="block text-sm font-bold text-navy-deep dark:text-white mb-2"
+                    >
+                      Service Type
+                    </label>
+                    <select
+                      id="service"
+                      class="w-full bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none transition-all"
+                      required
+                    >
+                      <option value="">Select Service</option>
+                      <option>Residential Repair</option>
+                      <option>Commercial Installation</option>
+                      <option>Emergency Service</option>
+                      <option>Lighting Design</option>
+                      <option>Panel Upgrade</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label
+                      class="block text-sm font-bold text-navy-deep dark:text-white mb-2"
+                    >
+                      Details
+                    </label>
+                    <textarea
+                      id="details"
+                      class="w-full bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none transition-all"
+                      placeholder="Briefly describe what you need help with..."
+                      rows="4"
+                    ></textarea>
+                  </div>
+
+                  <button
+                    class="w-full bg-primary hover:bg-primary/90 text-white font-black py-4 rounded-xl text-lg transition-all shadow-lg shadow-primary/20"
+                    type="submit"
+                  >
+                    Submit Request
+                  </button>
+                </form>
+              </div>
+              <div
+                class="bg-navy-deep p-10 lg:p-16 flex flex-col text-white relative"
+              >
+                <div class="absolute inset-0 opacity-10 pointer-events-none">
+                  <img
+                    alt="Industrial background"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx9wsu5Vv8LsQDkIjvwVynMi-As40DFkH7NehIApTZFtFgye9T3ClOeUUVEpm180bdbmezuLHTCSIMO2XMYw2YU1cu_LeobSZasF8cnvxQ216jVLdIxqpnPWhpFDj58XP9ALw9J0qNCif1AnTtqymd6q75IaTY_UINo8E2GJmhxwqCZ8OIPK4NhT8iilv921K8yyUQQqdgZiyDrK8vGrUMEcJDy-np2Fv80ZLRlkliwAmsQ31hStfEZ1-h70lQq0xs-ml-Oe9u8aBq"
+                  />
+                </div>
+                <div class="relative z-10">
+                  <h4 class="text-2xl font-bold mb-8">Contact Information</h4>
+                  <div class="space-y-8 flex-grow">
+                    <div class="flex gap-4">
+                      <span class="material-symbols-outlined text-primary"
+                        >location_on</span
+                      >
+                      <div>
+                        <p class="font-bold">Main Office</p>
+                        <p class="text-slate-400 text-sm">
+                          At Pathrud Tanda, Post Pathrud,<br />
+                          Sevali Road,<br />
+                          Jalna, Maharashtra – 431214,<br />
+                          India
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex gap-4">
+                      <span class="material-symbols-outlined text-primary"
+                        >call</span
+                      >
+                      <div>
+                        <p class="font-bold">Call Us 24/7</p>
+                        <p class="text-slate-400 text-sm">
+                          Pradip R : +91 8329477821<br />Krushna R: +91 9307563997
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex gap-4">
+                      <span class="material-symbols-outlined text-primary"
+                        >mail</span
+                      >
+                      <div>
+                        <p class="font-bold">Email Support</p>
+                        <p class="text-slate-400 text-sm">
+                          pradip.r@bhayaElectrical.com<br />krushna.s@bhayaElectrical.com
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="mt-12 p-6 bg-white/5 rounded-2xl border border-white/10"
+                  >
+                    <p
+                      class="text-xs uppercase tracking-widest font-bold text-primary mb-4"
+                    >
+                      Our Service Area
+                    </p>
+                    <div
+                      class="rounded-xl overflow-hidden h-40 bg-slate-800 relative"
+                    >
+                      <iframe
+                        src="https://www.google.com/maps?q=Jalna,Maharashtra&output=embed"
+                        class="w-full h-full rounded-xl opacity-80"
+                        style="border: 0"
+                        allowfullscreen=""
+                        loading="lazy"
+                      >
+                      </iframe>
+
+                      <div
+                        class="absolute inset-0 flex items-center justify-center"
+                      >
+                        <div
+                          class="bg-primary/80 backdrop-blur-sm p-3 rounded-full text-white animate-bounce"
+                        >
+                          <span class="material-symbols-outlined"
+                            >location_on</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                    <p class="text-center text-xs text-slate-500 mt-3">
+                      Serving Chicago and Greater Suburban Areas
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer
+      class="bg-white dark:bg-navy-deep border-t border-slate-200 dark:border-white/5 pt-5 pb-10"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+          <div class="col-span-1 lg:col-span-1">
+            <div class="flex items-start">
+              <img
+                src="logo.png"
+                alt="BhayaElectrical Logo"
+                class="h-20 w-auto object-contain"
+              />
+            </div>
+
+            <p
+              class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6"
+            >
+              Top-rated electrical services provider dedicated to safety,
+              efficiency, and professional workmanship across all residential
+              and commercial sectors.
+            </p>
+            <div class="flex gap-4">
+              <a
+                class="w-10 h-10 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-primary hover:text-white transition-all"
+                href="#"
+              >
+                <span class="material-symbols-outlined text-xl">share</span>
+              </a>
+              <a
+                class="w-10 h-10 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-primary hover:text-white transition-all"
+                href="#"
+              >
+                <span class="material-symbols-outlined text-xl">thumb_up</span>
+              </a>
+              <a
+                class="w-10 h-10 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-primary hover:text-white transition-all"
+                href="#"
+              >
+                <span class="material-symbols-outlined text-xl">public</span>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h5 class="text-navy-deep dark:text-white font-bold mb-6">
+              Quick Links
+            </h5>
+            <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Emergency Repair</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Residential Wiring</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Commercial Fit-outs</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >EV Charger Install</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Safety Inspections</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5 class="text-navy-deep dark:text-white font-bold mb-6">
+              Company
+            </h5>
+            <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >About Our Team</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Our Blog</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Service Areas</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Case Studies</a
+                >
+              </li>
+            </ul>
+          </div>
+         <div>
+  <h5 class="text-navy-deep dark:text-white font-bold mb-6">
+    Our Electricians
+  </h5>
+
+  <div class="grid grid-cols-2 gap-4">
+    <!-- Electrician Image 1 -->
+    <div
+      class="aspect-square rounded-xl overflow-hidden bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 shadow-sm group"
+    >
+      <img
+        src="images/pradip.jpeg"
+        alt="Licensed Electrician Working"
+        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      />
+    </div>
+
+    <!-- Electrician Image 2 -->
+    <div
+      class="aspect-square rounded-xl overflow-hidden bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 shadow-sm group"
+    >
+      <img
+        src="images/krushna.jpeg"
+        alt="Electrician Installing Electrical Panel"
+        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      />
+    </div>
+  </div>
+
+  <div class="mt-6 flex items-center gap-2">
+    <span class="material-symbols-outlined text-primary text-sm">
+      bolt
+    </span>
+    <p class="text-[10px] text-slate-400">
+      Professional Electrical Installations & Repairs
+    </p>
+  </div>
+</div>
+        </div>
+        <div
+          class="pt-8 border-t border-slate-200 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-4"
+        >
+          <p class="text-slate-500 dark:text-slate-400 text-xs text-center">
+            © 2024 BhayaElectrical Services Inc. All Rights Reserved. License
+            #EL-12345678
+          </p>
+          <div class="flex gap-6 text-xs text-slate-500 dark:text-slate-400">
+            <a class="hover:text-primary" href="#">Privacy Policy</a>
+            <a class="hover:text-primary" href="#">Terms of Service</a>
+            <a class="hover:text-primary" href="#">Cookie Settings</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-4">
+      <!-- Call Button -->
+      <a
+        href="tel:+918329477821"
+        class="w-14 h-14 bg-primary hover:bg-primary/90 text-white rounded-full shadow-lg flex items-center justify-center transition-all hover:scale-110 animate-spin"
+        style="animation-duration: 6s"
+      >
+        <span class="material-symbols-outlined">call</span>
+      </a>
+
+      <!-- WhatsApp Button -->
+      <a
+        href="https://wa.me/918329477821"
+        target="_blank"
+        class="w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg flex items-center justify-center transition-all hover:scale-110 animate-spin"
+        style="animation-duration: 8s"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 32 32"
+          class="w-6 h-6 fill-current"
+        >
+          <path
+            d="M16.001 3C8.822 3 3 8.823 3 16c0 2.82.928 5.422 2.495 7.532L3 29l5.64-2.462A12.93 12.93 0 0016 29c7.179 0 13-5.823 13-13S23.18 3 16.001 3zm0 23.999a10.89 10.89 0 01-5.563-1.53l-.399-.237-3.348 1.462.713-3.26-.26-.42A10.93 10.93 0 015.001 16c0-6.065 4.936-11 11-11s11 4.935 11 11-4.936 10.999-11 10.999zm6.062-8.374c-.332-.166-1.964-.969-2.267-1.078-.303-.11-.524-.166-.745.166s-.856 1.078-1.049 1.3c-.193.22-.387.25-.718.083-.332-.166-1.401-.516-2.669-1.646-.987-.881-1.653-1.969-1.846-2.3-.193-.332-.02-.512.146-.678.15-.149.332-.387.498-.58.166-.193.22-.332.332-.553.11-.22.055-.414-.027-.58-.083-.166-.745-1.8-1.02-2.467-.268-.644-.54-.556-.745-.566l-.635-.01c-.22 0-.58.083-.884.414s-1.16 1.135-1.16 2.768 1.188 3.213 1.353 3.435c.166.22 2.34 3.573 5.675 5.008.794.343 1.414.548 1.897.701.797.254 1.522.218 2.096.132.64-.096 1.964-.803 2.241-1.578.276-.775.276-1.439.193-1.578-.083-.139-.303-.22-.635-.387z"
+          />
+        </svg>
+      </a>
+
+      <!-- Scroll To Top Button -->
+      <button
+        onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+        class="w-14 h-14 bg-accent-yellow hover:bg-yellow-500 text-navy-deep rounded-full shadow-lg flex items-center justify-center transition-all hover:scale-110"
+      >
+        <span class="material-symbols-outlined">arrow_upward</span>
+      </button>
+    </div>
+
+    <script>
+      const emergencyBtn = document.getElementById("emergencyBtn");
+
+      // Array of Tailwind background colors
+      const colors = [
+        "bg-red-500 hover:bg-red-600",
+        "bg-yellow-400 hover:bg-yellow-500",
+        "bg-orange-500 hover:bg-orange-600",
+        "bg-pink-500 hover:bg-pink-600",
+        "bg-green-500 hover:bg-green-600",
+      ];
+
+      let current = 0;
+
+      setInterval(() => {
+        // Remove previous color classes
+        colors.forEach((c) => emergencyBtn.classList.remove(...c.split(" ")));
+
+        // Add new color
+        emergencyBtn.classList.add(...colors[current].split(" "));
+
+        // Move to next color
+        current = (current + 1) % colors.length;
+      }, 1000); // every 1 second
+    </script>
+
+    <script>
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const name = document.getElementById("name").value.trim();
+          const phone = document.getElementById("phone").value.trim();
+          const service = document.getElementById("service").value;
+          const alertBox = document.getElementById("formAlert");
+
+          alertBox.className = "hidden";
+
+          if (name.length < 3) {
+            showAlert(
+              "Please enter a valid full name (minimum 3 characters).",
+              "error",
+            );
+            return;
+          }
+
+          if (!/^[0-9]{10}$/.test(phone)) {
+            showAlert("Please enter a valid 10-digit phone number.", "error");
+            return;
+          }
+
+          if (service === "") {
+            showAlert("Please select a service type.", "error");
+            return;
+          }
+
+          showAlert(
+            "Your request has been submitted successfully! We will contact you soon.",
+            "success",
+          );
+          document.getElementById("contactForm").reset();
+        });
+
+      function showAlert(message, type) {
+        const alertBar = document.getElementById("topAlert");
+        const alertContent = document.getElementById("topAlertContent");
+        const alertMessage = document.getElementById("topAlertMessage");
+        const alertIcon = document.getElementById("topAlertIcon");
+
+        alertMessage.innerText = message;
+
+        if (type === "success") {
+          alertContent.className =
+            "bg-green-600 px-6 py-4 shadow-lg flex justify-between items-center text-white backdrop-blur-md";
+          alertIcon.innerText = "check_circle";
+        } else {
+          alertContent.className =
+            "bg-red-600 px-6 py-4 shadow-lg flex justify-between items-center text-white backdrop-blur-md";
+          alertIcon.innerText = "error";
+        }
+
+        // Slide down
+        alertBar.classList.remove("-translate-y-full");
+
+        // Auto hide after 5 sec
+        setTimeout(() => {
+          closeTopAlert();
+        }, 5000);
+      }
+
+      function closeTopAlert() {
+        document.getElementById("topAlert").classList.add("-translate-y-full");
+      }
+    </script>
+  </body>
+
+  <!-- Windows Style Top Alert -->
+  <div
+    id="topAlert"
+    class="fixed top-0 left-0 w-full z-[9999] transform -translate-y-full transition-transform duration-500"
+  >
+    <div
+      id="topAlertContent"
+      class="px-6 py-4 shadow-lg flex justify-between items-center text-white backdrop-blur-md"
+    >
+      <div class="flex items-center gap-3">
+        <span
+          id="topAlertIcon"
+          class="material-symbols-outlined text-xl"
+        ></span>
+        <p id="topAlertMessage" class="text-sm md:text-base font-semibold"></p>
+      </div>
+
+      <button onclick="closeTopAlert()" class="hover:scale-110 transition">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+  </div>
+</html>
